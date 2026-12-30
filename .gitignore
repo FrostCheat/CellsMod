@@ -1,0 +1,15 @@
+bin/
+obj/
+x64/
+dist/
+NativeBootstrap/NativeBootstrap/
+.vs/
+.vscode/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.zip

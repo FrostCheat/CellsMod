@@ -1,0 +1,10 @@
+{
+  "launcher_version": "1.0.0",
+  "minimum_launcher_version": "1.0.0",
+  "game_min_version": "0.0",
+  "game_max_version": "52.46",
+  "update_type": "optional",
+  "download_url": "https://github.com/OWNER/REPOSITORY/releases/latest/download/CellsMod-Windows-x64.zip",
+  "release_name": "CellsMod 1.0.0",
+  "release_notes": "Versión inicial."
+}
